@@ -1,0 +1,17 @@
+cd git-3
+git init
+echo " hello GIT" > main.txt
+git add main.txt
+git commit -m " initial commit"
+git checkout master
+git branch feature
+echo " new line " >> main.txt
+git add .
+git status
+git stash save " saved in stash"
+git stash list
+git checkout feature
+git stash apply
+cat main.txt
+git status
+git stash drop
