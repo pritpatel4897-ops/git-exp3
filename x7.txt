@@ -1,0 +1,20 @@
+cd 1BI25CS003
+mkdir Exp7
+cd Exp7
+git init
+git config --list
+echo "Hello-git" >>file1.txt
+git add file1.txt
+git commit -m "My first commit"
+echo "Hello-Bit" >>file2.txt
+git add file2.txt
+git commit -m "My second commit"
+git log --oneline
+git tag V1.0
+git tag
+git show V1.0
+git remote add origin https://github.com
+git branch -M main
+git push -u origin main
+git push origin V1.0
+git status
