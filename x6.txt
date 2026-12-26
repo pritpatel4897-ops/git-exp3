@@ -1,0 +1,17 @@
+mkdir git-6
+cd git-6
+git init -b master
+git branch
+echo "main file" > index.txt
+git add index.txt
+git commit -m "commit in main"
+git checkout -b feature
+echo " new feature" > login.txt
+git add login.txt
+git commit -m " added login feature"
+git checkout master
+echo "update on master" >> index.txt
+git add index.txt
+git commit -m "update on master"
+git merge feature -m "merged feature"
+git log --oneline --graph
