@@ -1,0 +1,15 @@
+mkdir Exp12
+cd Exp12
+git init
+git config --global user.name "aayush368"
+git config --global user.email "taayush628@gmail.com"
+git config --list
+echo "Hello" >> file1.txt
+git add file1.txt
+git commit -m "Commit C1"
+echo "Hi" >> file2.txt
+git add file2.txt
+git commit -m "Commit C2"
+git log --oneline
+git revert f8d46ff
+git log --oneline
