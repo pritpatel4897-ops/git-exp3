@@ -1,0 +1,14 @@
+cd 1BI25CS003
+mkdir Exp10
+cd Exp10
+git init
+git config --global user.name "aayush368"
+git config --global user.email "taayush628@gmail.com"
+git config --list
+echo "Hello" >> file1.txt
+git add file1.txt
+git commit -m "my 2nd commit"
+git log --oneline
+git show
+git log --author="taayush628"
+git log --author="taayush628" --since="2026-11-01" --until="2026-12-07"
