@@ -1,0 +1,28 @@
+cd 1BI25CS003
+mkdir Exp8
+cd Exp8
+mkdir cherry
+cd cherry
+git init
+git config --global user.name "aayush368"
+git config --global user.email "taayush628@gmail.com"
+git config --list
+echo "hello">>file1.txt
+git add file1.txt
+git commit -m "my initial commit"
+git checkout -b source-branch
+echo "feature">>file1.txt
+git add file1.txt
+git commit -m "Commit C1"
+echo "feature2">>file2.txt
+git add file2.txt
+git commit -m "Commit C2"
+echo "feature3">>file3.txt
+git add file3.txt
+git commit -m "Commit C3"
+git log --oneline
+git checkout master
+git checkout -b target-branch
+git log --oneline
+git cherry-pick 2cebd63^..45be3d5
+git log --oneline
