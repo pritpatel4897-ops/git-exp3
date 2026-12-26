@@ -1,0 +1,12 @@
+cd 1BI25CS003
+mkdir Exp 9
+cd Exp 9
+git init
+git config --global user.name "aayush 368"
+git config --global user.email "taayush628@gmail.com"
+git config --list
+echo "hello" >> file1.txt
+git add file1.txt
+git commit -m "Added Git history info"
+git log --oneline
+git show 4fad08c
