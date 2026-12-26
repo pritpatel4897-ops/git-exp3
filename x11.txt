@@ -1,0 +1,19 @@
+mkdir Exp11
+cd Exp11
+git init
+echo "Hello" >> file1.txt
+git add file1.txt
+git commit -m "my 1st commit"
+echo "Hi" >> file2.txt
+git add file2.txt
+git commit -m "my 2nd commit"
+echo "Hello 1" >> file3.txt
+git add file3.txt
+git commit -m "my 3rd commit"
+echo "Hello 2" >> file4.txt
+git add file4.txt
+git commit -m "my 4th commit"
+echo "Hello 3" >> file5.txt
+git add file5.txt
+git commit -m "my 5th commit"
+git log -n 5
